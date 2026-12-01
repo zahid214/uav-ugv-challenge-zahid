@@ -1,0 +1,77 @@
+import math
+import random
+
+import rclpy
+from rclpy.node import Node
+from geometry_msgs.msg import PoseStamped
+
+
+class UGVSImulator(Node):
+    def __init__(self):
+        super().__init__('ugv_simulator')
+        self.publisher = self.create_publisher(PoseStamped, '/ugv/pose', 10)
+
+        self.waypoints = [
+            (0.0, 0.0), (5.0, 0.0), (5.0, 5.0),
+            (0.0, 5.0), (0.0, 0.0)
+        ]
+
+        self.x, self.y = self.waypoints[0]
+        self.target_index = 1
+        self.speed = 0.5
+        self.noise_std = 0.10
+        self.dropout_every = 0
+        self.counter = 0
+        self.finished = False
+
+        self.timer = self.create_timer(0.1, self.update)
+        self.get_logger().info('UGV simulator started.')
+
+    def update(self):
+        self.counter += 1
+
+        if not self.finished:
+            target_x, target_y = self.waypoints[self.target_index]
+            dx = target_x - self.x
+            dy = target_y - self.y
+            distance = math.hypot(dx, dy)
+            step = self.speed * 0.1
+
+            if distance <= step:
+                self.x, self.y = target_x, target_y
+                self.target_index += 1
+
+                if self.target_index >= len(self.waypoints):
+                    self.finished = True
+                    self.get_logger().info('UGV reached final waypoint.')
+            elif distance > 0:
+                self.x += dx / distance * step
+                self.y += dy / distance * step
+
+        if self.dropout_every > 0 and self.counter % self.dropout_every == 0:
+            return
+
+        msg = PoseStamped()
+        msg.header.stamp = self.get_clock().now().to_msg()
+        msg.header.frame_id = 'map_ned'
+        msg.pose.position.x = self.x + random.gauss(0, self.noise_std)
+        msg.pose.position.y = self.y + random.gauss(0, self.noise_std)
+        msg.pose.position.z = 0.0
+        msg.pose.orientation.w = 1.0
+        self.publisher.publish(msg)
+
+
+def main(args=None):
+    rclpy.init(args=args)
+    node = UGVSImulator()
+    try:
+        rclpy.spin(node)
+    except KeyboardInterrupt:
+        pass
+    finally:
+        node.destroy_node()
+        rclpy.shutdown()
+
+
+if __name__ == '__main__':
+    main()

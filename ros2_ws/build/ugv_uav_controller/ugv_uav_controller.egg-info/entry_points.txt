@@ -1,0 +1,4 @@
+[console_scripts]
+telemetry_monitor = ugv_uav_controller.telemetry_monitor:main
+uav_tracking_controller = ugv_uav_controller.uav_tracking_controller:main
+ugv_simulator = ugv_uav_controller.ugv_simulator:main

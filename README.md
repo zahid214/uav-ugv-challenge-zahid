@@ -1,20 +1,28 @@
-# UAV-UGV Tracking Challenge
+# UAV-UGV tracking challenge: solution
 
-AlfaisalX take-home challenge for the Research Engineer (Robotics & UAV) role.
+Package: `ros2_ws/src/uav_tracker`. A ROS-free core (`tracker_core.py`, `state_machine.py`, `estimator.py`,
+`controller.py`) holds all decisions; `tracker_node.py` is a thin rclpy wrapper that streams PX4 offboard
+velocity setpoints from a 20 Hz timer (so the heartbeat is never blocked) and writes the CSV log.
 
-A one-week take-home (about 8 hours of work, deadline 1 December 2026), followed by a presentation and live demo at AlfaisalX.
+## State machine
+TAKEOFF -> SEARCH or TRACK -> (TRACK <-> HOLD) -> ASSIST -> LAND -> DONE.
+- Pose is stale if missing, older than `stale_timeout` (1 s) by its MESSAGE timestamp, or stamped in the future. Stale = never acted on.
+- HOLD on dropout (zero horizontal velocity); back to TRACK as soon as a fresh pose arrives; SEARCH (outward spiral) after `hold_timeout`.
+- ASSIST when the UGV is stopped (least-squares speed < `stop_speed` for `stop_time`) and the UAV is within `tolerance`; descends to `assist_alt` over it.
+- LAND beside the UGV (0.8 m offset), then the autopilot land command; DONE only when disarmed.
 
-The mission: a UAV in PX4 SITL with Gazebo finds, tracks, and assists a ground robot (UGV) that drives a waypoint route. The tracker is written in ROS 2 (Humble or Jazzy) with `rclpy`.
+## Run without ROS (unit tests + closed-loop mock mission)
+    scripts/run_mock.sh
 
-## Contents
+## Run in the simulator
+    colcon build --packages-select uav_tracker && source install/setup.bash
+    ros2 launch uav_tracker mission.launch.py hover_alt:=5.0 tolerance:=2.0 csv_path:=/work/tracking_log.csv
+Parameters: `ugv_pose_topic`, `ugv_frame` (enu|ned), `uav_spawn_x/y` (world ENU), see `tracker_node.py`.
 
-| Path | Purpose |
-|---|---|
-| `docs/challenge-brief.md` | Full brief: tasks, timeline, evaluation, scoring |
-| `docs/uav_design_template.md` | Template for Task A (UAV design) |
-| `SUBMISSION.md` | How candidates submit, in their own private repository |
-| `starter/` | Starter code (Docker image, tracker stub, planted-bug file). **Not yet added.** |
+## CSV
+`time_s,horizontal_distance_m,state,uav_alt_m,pose_age_s`
 
-## Status
-
-The brief is final. The starter code (Docker image, SITL launch, the tracker stub, and the Task C buggy copy) is still being written. Evaluation thresholds are set after the reference solution is calibrated.
+## Design decision I would change with more time
+Replace the proportional controller + alpha-beta filter with a constant-velocity Kalman filter that carries
+covariance, so SEARCH can be seeded with an uncertainty ellipse and a delayed pose (e.g. 300 ms) is
+compensated by predicting forward from the measurement time rather than just limiting extrapolation.

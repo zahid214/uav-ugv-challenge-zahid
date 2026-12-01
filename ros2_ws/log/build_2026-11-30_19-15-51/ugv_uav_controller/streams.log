@@ -1,0 +1,34 @@
+[2.377s] Invoking command in '/workspace/ros2_ws/src/ugv_uav_controller': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/workspace/ros2_ws/build/ugv_uav_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ugv_uav_controller build --build-base /workspace/ros2_ws/build/ugv_uav_controller/build install --record /workspace/ros2_ws/build/ugv_uav_controller/install.log --install-scripts $base/lib/ugv_uav_controller --single-version-externally-managed install_data
+[2.497s] running egg_info
+[2.497s] creating ../../build/ugv_uav_controller/ugv_uav_controller.egg-info
+[2.504s] writing ../../build/ugv_uav_controller/ugv_uav_controller.egg-info/PKG-INFO
+[2.504s] writing dependency_links to ../../build/ugv_uav_controller/ugv_uav_controller.egg-info/dependency_links.txt
+[2.504s] writing entry points to ../../build/ugv_uav_controller/ugv_uav_controller.egg-info/entry_points.txt
+[2.504s] writing requirements to ../../build/ugv_uav_controller/ugv_uav_controller.egg-info/requires.txt
+[2.504s] writing top-level names to ../../build/ugv_uav_controller/ugv_uav_controller.egg-info/top_level.txt
+[2.504s] writing manifest file '../../build/ugv_uav_controller/ugv_uav_controller.egg-info/SOURCES.txt'
+[2.519s] reading manifest file '../../build/ugv_uav_controller/ugv_uav_controller.egg-info/SOURCES.txt'
+[2.519s] writing manifest file '../../build/ugv_uav_controller/ugv_uav_controller.egg-info/SOURCES.txt'
+[2.519s] running build
+[2.519s] running build_py
+[2.519s] creating /workspace/ros2_ws/build/ugv_uav_controller/build
+[2.519s] creating /workspace/ros2_ws/build/ugv_uav_controller/build/lib
+[2.520s] creating /workspace/ros2_ws/build/ugv_uav_controller/build/lib/ugv_uav_controller
+[2.520s] copying ugv_uav_controller/__init__.py -> /workspace/ros2_ws/build/ugv_uav_controller/build/lib/ugv_uav_controller
+[2.520s] running install
+[2.523s] running install_lib
+[2.531s] creating /workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages/ugv_uav_controller
+[2.531s] copying /workspace/ros2_ws/build/ugv_uav_controller/build/lib/ugv_uav_controller/__init__.py -> /workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages/ugv_uav_controller
+[2.531s] byte-compiling /workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages/ugv_uav_controller/__init__.py to __init__.cpython-312.pyc
+[2.531s] running install_data
+[2.531s] creating /workspace/ros2_ws/install/ugv_uav_controller/share/ament_index
+[2.531s] creating /workspace/ros2_ws/install/ugv_uav_controller/share/ament_index/resource_index
+[2.532s] creating /workspace/ros2_ws/install/ugv_uav_controller/share/ament_index/resource_index/packages
+[2.532s] copying resource/ugv_uav_controller -> /workspace/ros2_ws/install/ugv_uav_controller/share/ament_index/resource_index/packages
+[2.532s] copying package.xml -> /workspace/ros2_ws/install/ugv_uav_controller/share/ugv_uav_controller
+[2.532s] running install_egg_info
+[2.540s] Copying ../../build/ugv_uav_controller/ugv_uav_controller.egg-info to /workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages/ugv_uav_controller-0.0.0-py3.12.egg-info
+[2.540s] running install_scripts
+[2.595s] Installing telemetry_monitor script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller
+[2.595s] writing list of installed files to '/workspace/ros2_ws/build/ugv_uav_controller/install.log'
+[2.608s] Invoked command in '/workspace/ros2_ws/src/ugv_uav_controller' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/workspace/ros2_ws/build/ugv_uav_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/ugv_uav_controller build --build-base /workspace/ros2_ws/build/ugv_uav_controller/build install --record /workspace/ros2_ws/build/ugv_uav_controller/install.log --install-scripts $base/lib/ugv_uav_controller --single-version-externally-managed install_data

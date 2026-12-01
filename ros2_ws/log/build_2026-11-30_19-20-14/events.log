@@ -1,0 +1,38 @@
+[0.000000] (-) TimerEvent: {}
+[0.000117] (ugv_uav_controller) JobQueued: {'identifier': 'ugv_uav_controller', 'dependencies': OrderedDict()}
+[0.000388] (ugv_uav_controller) JobStarted: {'identifier': 'ugv_uav_controller'}
+[0.099636] (-) TimerEvent: {}
+[0.199756] (-) TimerEvent: {}
+[0.299870] (-) TimerEvent: {}
+[0.399956] (-) TimerEvent: {}
+[0.500091] (-) TimerEvent: {}
+[0.525028] (ugv_uav_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/ros2_ws/build/ugv_uav_controller/build', '--no-deps', 'symlink_data', '--force'], 'cwd': '/workspace/ros2_ws/build/ugv_uav_controller', 'env': {'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/px4-gazebo/lib/gz/plugins', 'GZ_SIM_SERVER_CONFIG_PATH': '/opt/px4-gazebo/share/gz/server.config', 'GZ_SIM_RESOURCE_PATH': '/opt/px4-gazebo/share/gz/models:/opt/px4-gazebo/share/gz/worlds', 'PX4_GZ_MODELS': '/opt/px4-gazebo/share/gz/models', 'RUNS_IN_DOCKER': 'true', 'HOSTNAME': 'aa199edfacd0', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/px4_ros2/install/px4_ros2_cpp/lib:/opt/px4_ros2/install/px4_msgs/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'COLCON_PREFIX_PATH': '/opt/px4_ros2/install', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/bin:/opt/px4-gazebo/bin:/opt/px4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'PX4_GZ_WORLDS': '/opt/px4-gazebo/share/gz/worlds', 'AMENT_PREFIX_PATH': '/opt/px4_ros2/install/example_mode_with_rclpy_py:/opt/px4_ros2/install/example_mode_goto_py:/opt/px4_ros2/install/px4_ros2_py:/opt/px4_ros2/install/example_rover_velocity_mode_cpp:/opt/px4_ros2/install/example_mode_with_executor_cpp:/opt/px4_ros2/install/example_mode_vtol_cpp:/opt/px4_ros2/install/example_mode_rtl_replacement_cpp:/opt/px4_ros2/install/example_mode_mission_cpp:/opt/px4_ros2/install/example_mode_manual_cpp:/opt/px4_ros2/install/example_mode_goto_global_cpp:/opt/px4_ros2/install/example_mode_goto_cpp:/opt/px4_ros2/install/example_mode_fw_attitude_cpp:/opt/px4_ros2/install/example_local_navigation_cpp:/opt/px4_ros2/install/example_global_navigation_cpp:/opt/px4_ros2/install/example_executor_with_multiple_modes_cpp:/opt/px4_ros2/install/px4_ros2_cpp:/opt/px4_ros2/install/px4_msgs:/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'PX4_SIM_MODEL': 'gz_x500', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/ros2_ws/build/ugv_uav_controller', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/ros2_ws/build/ugv_uav_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages:/opt/px4_ros2/build/example_mode_with_rclpy_py:/opt/px4_ros2/install/example_mode_with_rclpy_py/lib/python3.12/site-packages:/opt/px4_ros2/build/example_mode_goto_py:/opt/px4_ros2/install/example_mode_goto_py/lib/python3.12/site-packages:/opt/px4_ros2/install/px4_ros2_py/lib/python3.12/site-packages:/opt/px4_ros2/install/px4_msgs/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1', 'CMAKE_PREFIX_PATH': '/opt/px4_ros2/install/px4_ros2_py:/opt/px4_ros2/install/example_rover_velocity_mode_cpp:/opt/px4_ros2/install/example_mode_with_executor_cpp:/opt/px4_ros2/install/example_mode_vtol_cpp:/opt/px4_ros2/install/example_mode_rtl_replacement_cpp:/opt/px4_ros2/install/example_mode_mission_cpp:/opt/px4_ros2/install/example_mode_manual_cpp:/opt/px4_ros2/install/example_mode_goto_global_cpp:/opt/px4_ros2/install/example_mode_goto_cpp:/opt/px4_ros2/install/example_mode_fw_attitude_cpp:/opt/px4_ros2/install/example_local_navigation_cpp:/opt/px4_ros2/install/example_global_navigation_cpp:/opt/px4_ros2/install/example_executor_with_multiple_modes_cpp:/opt/px4_ros2/install/px4_ros2_cpp:/opt/px4_ros2/install/px4_msgs'}, 'shell': False}
+[0.600140] (-) TimerEvent: {}
+[0.671306] (ugv_uav_controller) StdoutLine: {'line': b'running develop\n'}
+[0.700193] (-) TimerEvent: {}
+[0.758968] (ugv_uav_controller) StdoutLine: {'line': b'running egg_info\n'}
+[0.766697] (ugv_uav_controller) StdoutLine: {'line': b'writing ugv_uav_controller.egg-info/PKG-INFO\n'}
+[0.766888] (ugv_uav_controller) StdoutLine: {'line': b'writing dependency_links to ugv_uav_controller.egg-info/dependency_links.txt\n'}
+[0.767193] (ugv_uav_controller) StdoutLine: {'line': b'writing entry points to ugv_uav_controller.egg-info/entry_points.txt\n'}
+[0.767261] (ugv_uav_controller) StdoutLine: {'line': b'writing requirements to ugv_uav_controller.egg-info/requires.txt\n'}
+[0.767313] (ugv_uav_controller) StdoutLine: {'line': b'writing top-level names to ugv_uav_controller.egg-info/top_level.txt\n'}
+[0.782003] (ugv_uav_controller) StdoutLine: {'line': b"reading manifest file 'ugv_uav_controller.egg-info/SOURCES.txt'\n"}
+[0.782345] (ugv_uav_controller) StdoutLine: {'line': b"writing manifest file 'ugv_uav_controller.egg-info/SOURCES.txt'\n"}
+[0.789715] (ugv_uav_controller) StdoutLine: {'line': b'running build_ext\n'}
+[0.800235] (-) TimerEvent: {}
+[0.900343] (-) TimerEvent: {}
+[1.000473] (-) TimerEvent: {}
+[1.100572] (-) TimerEvent: {}
+[1.200718] (-) TimerEvent: {}
+[1.300871] (-) TimerEvent: {}
+[1.401020] (-) TimerEvent: {}
+[1.405985] (ugv_uav_controller) StdoutLine: {'line': b'Creating /workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages/ugv-uav-controller.egg-link (link to .)\n'}
+[1.406377] (ugv_uav_controller) StdoutLine: {'line': b'Installing telemetry_monitor script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller\n'}
+[1.406533] (ugv_uav_controller) StdoutLine: {'line': b'\n'}
+[1.406654] (ugv_uav_controller) StdoutLine: {'line': b'Installed /workspace/ros2_ws/build/ugv_uav_controller\n'}
+[1.406795] (ugv_uav_controller) StdoutLine: {'line': b'running symlink_data\n'}
+[1.406944] (ugv_uav_controller) StdoutLine: {'line': b'symbolically linking /workspace/ros2_ws/build/ugv_uav_controller/resource/ugv_uav_controller -> /workspace/ros2_ws/install/ugv_uav_controller/share/ament_index/resource_index/packages\n'}
+[1.406984] (ugv_uav_controller) StdoutLine: {'line': b'symbolically linking /workspace/ros2_ws/build/ugv_uav_controller/package.xml -> /workspace/ros2_ws/install/ugv_uav_controller/share/ugv_uav_controller\n'}
+[1.421344] (ugv_uav_controller) CommandEnded: {'returncode': 0}
+[1.428224] (ugv_uav_controller) JobEnded: {'identifier': 'ugv_uav_controller', 'rc': 0}
+[1.428833] (-) EventReactorShutdown: {}

@@ -1,0 +1,17 @@
+running develop
+running egg_info
+writing ugv_uav_controller.egg-info/PKG-INFO
+writing dependency_links to ugv_uav_controller.egg-info/dependency_links.txt
+writing entry points to ugv_uav_controller.egg-info/entry_points.txt
+writing requirements to ugv_uav_controller.egg-info/requires.txt
+writing top-level names to ugv_uav_controller.egg-info/top_level.txt
+reading manifest file 'ugv_uav_controller.egg-info/SOURCES.txt'
+writing manifest file 'ugv_uav_controller.egg-info/SOURCES.txt'
+running build_ext
+Creating /workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages/ugv-uav-controller.egg-link (link to .)
+Installing telemetry_monitor script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller
+Installing uav_tracking_controller script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller
+Installing ugv_simulator script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller
+
+Installed /workspace/ros2_ws/build/ugv_uav_controller
+running symlink_data

@@ -1,0 +1,10 @@
+/**:
+  ros__parameters:
+    hover_altitude_m: 5.0
+    horizontal_tolerance_m: 2.0
+    horizontal_offset_m: 1.0
+    ugv_pose_stale_timeout_s: 1.0
+    search_after_stale_s: 2.0
+    recovery_deadline_s: 5.0
+    csv_log_path: /tmp/ugv_uav_tracking_distance.csv
+    flight_commands_enabled: false

@@ -1,0 +1,33 @@
+[0.000000] (-) TimerEvent: {}
+[0.000556] (-) JobUnselected: {'identifier': 'uav_tracker'}
+[0.000584] (ugv_uav_controller) JobQueued: {'identifier': 'ugv_uav_controller', 'dependencies': OrderedDict()}
+[0.000606] (ugv_uav_controller) JobStarted: {'identifier': 'ugv_uav_controller'}
+[0.099980] (-) TimerEvent: {}
+[0.200197] (-) TimerEvent: {}
+[0.300346] (-) TimerEvent: {}
+[0.400480] (-) TimerEvent: {}
+[0.500621] (-) TimerEvent: {}
+[0.521280] (ugv_uav_controller) Command: {'cmd': ['/usr/bin/python3', '-W', 'ignore:setup.py install is deprecated', '-W', 'ignore:easy_install command is deprecated', 'setup.py', 'develop', '--editable', '--build-directory', '/workspace/ros2_ws/build/ugv_uav_controller/build', '--no-deps', 'symlink_data'], 'cwd': '/workspace/ros2_ws/build/ugv_uav_controller', 'env': {'GZ_SIM_SYSTEM_PLUGIN_PATH': '/opt/px4-gazebo/lib/gz/plugins', 'GZ_SIM_SERVER_CONFIG_PATH': '/opt/px4-gazebo/share/gz/server.config', 'GZ_SIM_RESOURCE_PATH': '/opt/px4-gazebo/share/gz/models:/opt/px4-gazebo/share/gz/worlds', 'PX4_GZ_MODELS': '/opt/px4-gazebo/share/gz/models', 'RUNS_IN_DOCKER': 'true', 'HOSTNAME': 'aa199edfacd0', 'SHLVL': '0', 'LD_LIBRARY_PATH': '/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/lib', 'HOME': '/root', 'OLDPWD': '/workspace', 'ROS_PYTHON_VERSION': '3', 'DEBUGINFOD_URLS': 'https://debuginfod.ubuntu.com', 'ROS_DISTRO': 'jazzy', '_': '/usr/bin/colcon', 'ROS_VERSION': '2', 'QT_X11_NO_MITSHM': '1', 'PATH': '/opt/ros/jazzy/bin:/opt/px4-gazebo/bin:/opt/px4/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin', 'LANG': 'C.UTF-8', 'PX4_GZ_WORLDS': '/opt/px4-gazebo/share/gz/worlds', 'AMENT_PREFIX_PATH': '/opt/ros/jazzy', 'DEBIAN_FRONTEND': 'noninteractive', 'PX4_SIM_MODEL': 'gz_x500', 'ROS_AUTOMATIC_DISCOVERY_RANGE': 'SUBNET', 'PWD': '/workspace/ros2_ws/build/ugv_uav_controller', 'LC_ALL': 'C.UTF-8', 'PYTHONPATH': '/workspace/ros2_ws/build/ugv_uav_controller/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages', 'COLCON': '1'}, 'shell': False}
+[0.600727] (-) TimerEvent: {}
+[0.674565] (ugv_uav_controller) StdoutLine: {'line': b'running develop\n'}
+[0.700822] (-) TimerEvent: {}
+[0.748143] (ugv_uav_controller) StdoutLine: {'line': b'running egg_info\n'}
+[0.755572] (ugv_uav_controller) StdoutLine: {'line': b'writing ugv_uav_controller.egg-info/PKG-INFO\n'}
+[0.755756] (ugv_uav_controller) StdoutLine: {'line': b'writing dependency_links to ugv_uav_controller.egg-info/dependency_links.txt\n'}
+[0.755928] (ugv_uav_controller) StdoutLine: {'line': b'writing entry points to ugv_uav_controller.egg-info/entry_points.txt\n'}
+[0.756058] (ugv_uav_controller) StdoutLine: {'line': b'writing requirements to ugv_uav_controller.egg-info/requires.txt\n'}
+[0.756192] (ugv_uav_controller) StdoutLine: {'line': b'writing top-level names to ugv_uav_controller.egg-info/top_level.txt\n'}
+[0.772298] (ugv_uav_controller) StdoutLine: {'line': b"reading manifest file 'ugv_uav_controller.egg-info/SOURCES.txt'\n"}
+[0.772737] (ugv_uav_controller) StdoutLine: {'line': b"writing manifest file 'ugv_uav_controller.egg-info/SOURCES.txt'\n"}
+[0.781381] (ugv_uav_controller) StdoutLine: {'line': b'running build_ext\n'}
+[0.781532] (ugv_uav_controller) StdoutLine: {'line': b'Creating /workspace/ros2_ws/install/ugv_uav_controller/lib/python3.12/site-packages/ugv-uav-controller.egg-link (link to .)\n'}
+[0.781775] (ugv_uav_controller) StdoutLine: {'line': b'Installing telemetry_monitor script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller\n'}
+[0.781899] (ugv_uav_controller) StdoutLine: {'line': b'Installing uav_tracking_controller script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller\n'}
+[0.781976] (ugv_uav_controller) StdoutLine: {'line': b'Installing ugv_simulator script to /workspace/ros2_ws/install/ugv_uav_controller/lib/ugv_uav_controller\n'}
+[0.782137] (ugv_uav_controller) StdoutLine: {'line': b'\n'}
+[0.782176] (ugv_uav_controller) StdoutLine: {'line': b'Installed /workspace/ros2_ws/build/ugv_uav_controller\n'}
+[0.782211] (ugv_uav_controller) StdoutLine: {'line': b'running symlink_data\n'}
+[0.797139] (ugv_uav_controller) CommandEnded: {'returncode': 0}
+[0.800973] (-) TimerEvent: {}
+[0.802967] (ugv_uav_controller) JobEnded: {'identifier': 'ugv_uav_controller', 'rc': 0}
+[0.803590] (-) EventReactorShutdown: {}
